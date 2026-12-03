@@ -105,7 +105,9 @@ int main() {
         return 1;
     }
 
+
     hero.eventLog.push_front("began session as \"" + hero.heroName + "\"");
+
 
     printHelp();
     std::cout << "\n";
