@@ -67,7 +67,10 @@ void printHelp() {
 
 }  // anonymous namespace
 
+
+
 int main() {
+
     std::cout << "\n=== THE CHAIN VAULT ===\n\n";
 
     std::cout << "What is your name, adventurer? ";
